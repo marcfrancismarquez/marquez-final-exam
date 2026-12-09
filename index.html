@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marc Francis M. Marquez | Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Marc Francis M. Marquez, BSIT student at Filamer Christian University.">
+  <meta name="theme-color" content="#0b1210">
+
+  <!-- Tailwind via CDN (required) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pine:  { 950: '#060b09', 900: '#0b1210', 800: '#121c18', 700: '#1c2a24', 600: '#2f6f52' },
+            sage:  { 100: '#e8f0ea', 300: '#b7d3a8', 400: '#9bbf8a', 500: '#7da66c' },
+            mist:  '#9fb5a9'
+          },
+          fontFamily: {
+            display: ['"Young Serif"', 'Georgia', 'serif'],
+            body: ['Figtree', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS (fonts, shapes, small animation) -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Marks the page as JS-enabled so scroll reveal only hides things when it can show them again -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body class="bg-pine-900 text-sage-100 font-body antialiased">
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="sticky top-0 z-50 bg-pine-900/90 backdrop-blur border-b border-pine-700">
+    <nav class="max-w-5xl mx-auto px-5 py-3 flex flex-wrap items-center justify-between gap-x-6 gap-y-2" aria-label="Main navigation">
+      <a href="#hero" class="font-display text-lg text-sage-300">My Portfolio</a>
+
+      <button id="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false"
+              class="md:hidden px-3 py-1.5 rounded-full border border-pine-600 text-sm text-sage-300 hover:bg-pine-800 transition-colors">
+        Menu
+      </button>
+
+      <ul id="nav-menu" class="hidden w-full flex-col gap-2 pt-2 text-sm text-mist md:flex md:w-auto md:flex-row md:gap-x-5 md:pt-0">
+        <li><a class="nav-link hover:text-sage-300" href="#video">Video</a></li>
+        <li><a class="nav-link hover:text-sage-300" href="#about">About</a></li>
+        <li><a class="nav-link hover:text-sage-300" href="#skills">Skills</a></li>
+        <li><a class="nav-link hover:text-sage-300" href="#projects">Projects</a></li>
+        <li><a class="nav-link hover:text-sage-300" href="#contact">Contact</a></li>
+        <li><a class="nav-link hover:text-sage-300" href="#exhibit">Exhibit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HERO ============ -->
+    <section id="hero" class="max-w-5xl mx-auto px-5 pt-14 pb-20 md:pt-20 md:pb-28 grid md:grid-cols-5 gap-10 items-center">
+      <div class="md:col-span-3 order-2 md:order-1 hero-in">
+        <p class="text-sage-400 mb-3">Hi, I'm</p>
+        <h1 class="font-display text-5xl sm:text-6xl leading-tight text-sage-100">Marc Francis M. Marquez</h1>
+        <!-- TODO: rewrite this line in your own voice, something only you could say -->
+        <p class="mt-5 text-lg text-mist max-w-md leading-relaxed">
+          A student who is willing to learn more about technology.
+        </p>
+        <div class="mt-8">
+          <a href="#projects" class="inline-block px-10 py-4 rounded-full bg-sage-300 text-pine-950 font-display font-bold text-xl hover:bg-sage-400 hover:-translate-y-0.5 transition">See my projects</a>
+        </div>
+      </div>
+
+      <!-- Profile picture (1 professional-looking photo) -->
+      <div class="md:col-span-2 order-1 md:order-2 flex justify-center">
+        <div class="img-slot relative overflow-hidden arch w-56 h-72 sm:w-64 sm:h-80 bg-pine-800 border border-pine-600">
+          <img src="pictures/PF.jpg" alt="Portrait of Marc Francis M. Marquez" class="absolute inset-0 w-full h-full object-cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. VIDEO INTRODUCTION ============ -->
+    <section id="video" class="bg-pine-950 border-y border-pine-700">
+      <div class="max-w-3xl mx-auto px-5 py-16 md:py-20">
+        <h2 class="reveal font-display text-3xl text-sage-300">Video introduction</h2>
+        <p class="reveal mt-2 text-mist" style="--d:.08s">30 seconds: who I am and what I built.</p>
+
+        <div class="reveal mt-8 rounded-2xl overflow-hidden border border-pine-600 bg-pine-800 aspect-video" style="--d:.16s">
+          <video class="w-full h-full object-cover" controls preload="metadata" poster="images/video-poster.jpg">
+            <source src="videos/intro.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <!-- Or use a YouTube embed instead of the <video> tag -->
+      </div>
+    </section>
+
+    <!-- ============ 3. ABOUT ME ============ -->
+    <section id="about" class="max-w-5xl mx-auto px-5 py-16 md:py-24 grid md:grid-cols-5 gap-10">
+      <div class="md:col-span-2">
+        <h2 class="reveal font-display text-3xl text-sage-300">About me</h2>
+        <div class="reveal img-slot relative overflow-hidden mt-6 w-full aspect-[4/5] rounded-2xl bg-pine-800 border border-pine-600" style="--d:.1s">
+          <img src="pictures/pic bout me.jpg" alt="Photo of something that shows who I am" class="absolute inset-0 w-full h-full object-cover">
+        </div>
+      </div>
+
+     <div class="reveal md:col-span-3 md:mt-[3.75rem] space-y-5 text-lg sm:text-xl text-mist leading-relaxed max-w-prose" style="--d:.15s">
+        <p>
+          <span class="text-sage-100 font-semibold">My name is Marc Francis M. Marquez, and I'm from Poblacion, Sapian, Capiz.</span>
+          I am 19 years old, a 2nd year Bachelor of Science in Information Technology student at Filamer Christian University.
+          I got into technology because I enjoy discovering new things and learning how different technologies work. My dream is to become an animator, because I want to learn more about technology and develop computer skills to improve my drawing and animation skills.
+        </p>
+
+        <!-- Currently into list -->
+        <div class="pt-4">
+          <h3 class="font-display text-xl text-sage-300">Currently into</h3>
+          <ul class="mt-3 space-y-2">
+            <li>Experimenting with Tailwind CSS and JavaScript while learning new concepts</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. SKILLS / TOOLS ============ -->
+    <section id="skills" class="bg-pine-950 border-y border-pine-700">
+      <div class="max-w-5xl mx-auto px-5 py-16 md:py-24">
+        <h2 class="reveal font-display text-3xl text-sage-300">Skills and tools</h2>
+       <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <div class="reveal card rounded-2xl bg-pine-800 border border-pine-700 p-6" style="--d:.1s">
+            <h3 class="font-display text-xl text-sage-100">Design</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li class="chip">Figma</li>
+              <li class="chip">Canva</li>
+            </ul>
+          </div>
+
+          <div class="reveal card rounded-2xl bg-pine-800 border border-pine-700 p-6" style="--d:.2s">
+            <h3 class="font-display text-xl text-sage-100">Front-end</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li class="chip">HTML</li>
+              <li class="chip">Tailwind CSS</li>
+            </ul>
+          </div>
+
+          <div class="reveal card rounded-2xl bg-pine-800 border border-pine-700 p-6" style="--d:.3s">
+            <h3 class="font-display text-xl text-sage-100">Back-end and other</h3>
+            <ul class="mt-4 flex flex-wrap gap-2 text-sm">
+              <li class="chip">Microsoft Access</li>
+              <li class="chip">Git and GitHub</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. PROJECTS (at least 3) ============ -->
+    <section id="projects" class="max-w-5xl mx-auto px-5 py-16 md:py-24">
+      <h2 class="reveal font-display text-3xl text-sage-300">Projects</h2>
+      <p class="reveal mt-2 text-mist" style="--d:.08s">Each one with the story behind it.</p>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+
+        <!-- Project 1 -->
+        <article class="reveal card rounded-2xl overflow-hidden bg-pine-800 border border-pine-700 flex flex-col" style="--d:.1s">
+          <div class="img-slot relative overflow-hidden aspect-video bg-pine-700">
+            <img src="pictures/grid.png" alt="Screenshot of Project One" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="font-display text-xl text-sage-100">Photo Gallery</h3>
+            <p class="mt-2 text-mist text-sm leading-relaxed">A website Thats shows different pictures like nature pictures and drawings. </p>
+            <dl class="mt-4 text-sm space-y-1">
+              <div class="flex gap-2"><dt class="text-sage-400">Role:</dt><dd>designed the whole layout.</dd></div>
+              <div class="flex gap-2"><dt class="text-sage-400">Tools:</dt><dd>HTML,CSS</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="reveal card rounded-2xl overflow-hidden bg-pine-800 border border-pine-700 flex flex-col" style="--d:.2s">
+          <div class="img-slot relative overflow-hidden aspect-video bg-pine-700">
+            <img src="pictures/codexx.png" alt="Screenshot of Project Two" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="font-display text-xl text-sage-100">IT SUPPORT SYSTEM</h3>
+            <p class="mt-2 text-mist text-sm leading-relaxed">A campus IT support visual concept to help students solve their concerns.</p>
+            <dl class="mt-4 text-sm space-y-1">
+              <div class="flex gap-2"><dt class="text-sage-400">Role:</dt><dd>Compliance and security Auditor</dd></div>
+              <div class="flex gap-2"><dt class="text-sage-400">Tools:</dt><dd>Figma, UI/UX Design</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="reveal card rounded-2xl overflow-hidden bg-pine-800 border border-pine-700 flex flex-col" style="--d:.3s">
+          <div class="img-slot relative overflow-hidden aspect-video bg-pine-700">
+            <img src="pictures/access.png" alt="Screenshot of Project Three" class="absolute inset-0 w-full h-full object-cover">
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="font-display text-xl text-sage-100">Data Base System</h3>
+            <p class="mt-2 text-mist text-sm leading-relaxed">A data base project designed to show the customer lists,menu and orders.</p>
+            <dl class="mt-4 text-sm space-y-1">
+              <div class="flex gap-2"><dt class="text-sage-400">Role:</dt><dd>Data base Designer</dd></div>
+              <div class="flex gap-2"><dt class="text-sage-400">Tools:</dt><dd>Microsoft Access</dd></div>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ 6. CONTACT ============ -->
+    <section id="contact" class="bg-pine-950 border-y border-pine-700">
+      <div class="max-w-3xl mx-auto px-5 py-16 md:py-24 text-center">
+        <h2 class="reveal font-display text-3xl text-sage-300">Contact</h2>
+        <!-- TODO: write your own closing line -->
+        <p class="reveal mt-3 text-mist" style="--d:.08s">A short closing line in your own voice.</p>
+
+        <ul class="reveal mt-8 flex flex-wrap justify-center gap-3" style="--d:.16s">
+          <li><a href="https://mail.google.com/mail/?view=cm&to=marc86696@gmail.com" target="_blank" rel="noopener noreferrer" class="inline-block px-5 py-2.5 rounded-full bg-sage-300 text-pine-950 font-semibold hover:bg-sage-400 hover:-translate-y-0.5 transition">marc86696@gmail.com</a></li>
+          <li><a href="https://github.com/megatronax" target="_blank" rel="noopener noreferrer" class="inline-block px-5 py-2.5 rounded-full border border-sage-400 text-sage-300 hover:bg-pine-800 hover:-translate-y-0.5 transition">GitHub</a></li>
+          <li><a href="https://www.facebook.com/share/1FBHMjo54Y/" target="_blank" rel="noopener noreferrer" class="inline-block px-5 py-2.5 rounded-full border border-sage-400 text-sage-300 hover:bg-pine-800 hover:-translate-y-0.5 transition">Facebook</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 7. EXHIBIT VISIT (last section) ============ -->
+    <section id="exhibit" class="max-w-6xl mx-auto px-5 py-16 md:py-24">
+      <h2 class="reveal font-display text-3xl text-sage-300">Exhibit visit</h2>
+      <p class="reveal mt-2 text-mist" style="--d:.08s">My proof of attendance. Tap a photo to enlarge it.</p>
+
+      <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-8">
+
+        <figure class="reveal card relative overflow-hidden rounded-2xl bg-pine-800 border border-pine-700" style="--d:.1s">
+          <button type="button" class="photo-btn img-slot relative block w-full overflow-hidden aspect-[4/5] bg-pine-700" data-caption="Business card activity" aria-label="View larger: business card activity">
+            <img src="pictures/hommies.jpg" alt="Business card activity at the exhibit" class="absolute inset-0 w-full h-full max-w-full object-cover">
+          </button>
+          <figcaption class="p-4 text-sm text-mist">Me and lil broskies</figcaption>
+        </figure>
+
+        <figure class="reveal card relative overflow-hidden rounded-2xl bg-pine-800 border border-pine-700" style="--d:.2s">
+          <button type="button" class="photo-btn img-slot relative block w-full overflow-hidden aspect-[4/5] bg-pine-700" data-caption="Grid gallery" aria-label="View larger: grid gallery">
+            <img src="pictures/exhibit1.jpg" alt="Grid gallery at the exhibit" class="absolute inset-0 w-full h-full max-w-full object-cover">
+          </button>
+          <figcaption class="p-4 text-sm text-mist">A fighting game me and bro play that use hand gestures to make the pokemons attack</figcaption>
+        </figure>
+
+        <figure class="reveal card relative overflow-hidden rounded-2xl bg-pine-800 border border-pine-700" style="--d:.3s">
+          <button type="button" class="photo-btn img-slot relative block w-full overflow-hidden aspect-[4/5] bg-pine-700" data-caption="Grid template" aria-label="View larger: grid template">
+            <img src="pictures/2.jpg" alt="Grid template at the exhibit" class="absolute inset-0 w-full h-full max-w-full object-cover object-[30%_center]">
+          </button>
+          <figcaption class="p-4 text-sm text-mist">Trying one of the group's own version of Rock paper and scissor</figcaption>
+        </figure>
+
+      </div>
+
+      <div class="reveal mt-12 max-w-prose space-y-4 text-lg text-mist leading-relaxed" style="--d:.1s">
+        <h3 class="font-display text-2xl text-sage-300">My story</h3>
+        <p>
+          My visit during the exhibition by 3rd year's project was very amazing and I was intrigued because instead using like key buttons they use face tracking and hand gestures,they really showcase their talent and skills on the project. The group  that has own pokemon version playstyle really caught my attention because since im a pokemon fan, it was a fun experience playing their own playstyle 
+        like intead of key buttons they use face track/face sensor and hand gestures to choose  their pokemon or attack the opponent pokemon.I also enjoy talking to my seniors because they tell me how their app/game works. So after the exhibit it motivates be to work harder to surpass my current limit.
+      </div>
+    </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-pine-950 border-t border-pine-700">
+    <p class="max-w-5xl mx-auto px-5 py-6 text-sm text-mist text-center">
+      &copy; 2026 Marc Francis M. Marquez. Built with HTML and Tailwind CSS.
+    </p>
+  </footer>
+
+  <!-- Back to top -->
+  <a href="#hero" id="to-top" class="to-top px-4 py-2 rounded-full bg-sage-300 text-pine-950 text-sm font-semibold hover:bg-sage-400" aria-label="Back to top">Top</a>
+
+  <!-- Photo viewer (hidden until a photo is clicked) -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <div class="lightbox-panel">
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-cap" class="mt-3 text-sm text-mist"></p>
+      <button id="lightbox-close" type="button" class="mt-3 px-4 py-2 rounded-full border border-sage-400 text-sage-300 text-sm hover:bg-pine-800 transition-colors">Close</button>
+    </div>
+  </div>
+
+  <!-- Small enhancements. The page still works without this script. -->
+  <script>
+    (function () {
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Mobile menu
+      var toggle = document.getElementById('nav-toggle');
+      var menu = document.getElementById('nav-menu');
+      function setMenu(open) {
+        menu.classList.toggle('hidden', !open);
+        toggle.setAttribute('aria-expanded', String(open));
+      }
+      toggle.addEventListener('click', function () {
+        setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+      });
+      menu.addEventListener('click', function (e) {
+        if (e.target.closest('a')) setMenu(false);
+      });
+
+      // Scroll reveal
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !reduceMotion) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-in');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        reveals.forEach(function (el) { io.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-in'); });
+      }
+
+      // Highlight the nav link of the section on screen
+      var links = document.querySelectorAll('.nav-link');
+      var sections = [];
+      links.forEach(function (link) {
+        var s = document.querySelector(link.getAttribute('href'));
+        if (s) sections.push({ link: link, el: s });
+      });
+      function updateActive() {
+        var y = window.scrollY + 120;
+        var current = null;
+        sections.forEach(function (item) {
+          if (item.el.offsetTop <= y) current = item;
+        });
+        links.forEach(function (l) { l.classList.remove('is-active'); });
+        if (current) current.link.classList.add('is-active');
+      }
+
+      // Back to top button
+      var toTop = document.getElementById('to-top');
+      function onScroll() {
+        updateActive();
+        toTop.classList.toggle('is-visible', window.scrollY > 500);
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // Make every in-page link scroll to its section (also works in preview panes that block #links)
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          var id = a.getAttribute('href');
+          if (id.length < 2) return;
+          var target = document.querySelector(id);
+          if (!target) return;
+          e.preventDefault();
+          target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+        });
+      });
+
+      // Photo viewer for the exhibit photos
+      var box = document.getElementById('lightbox');
+      var boxImg = document.getElementById('lightbox-img');
+      var boxCap = document.getElementById('lightbox-cap');
+      document.querySelectorAll('.photo-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var img = btn.querySelector('img');
+          boxImg.src = img.getAttribute('src');
+          boxImg.alt = img.getAttribute('alt');
+          boxCap.textContent = btn.getAttribute('data-caption') || '';
+          box.hidden = false;
+        });
+      });
+      function closeBox() { box.hidden = true; boxImg.src = ''; }
+      document.getElementById('lightbox-close').addEventListener('click', closeBox);
+      box.addEventListener('click', function (e) { if (e.target === box) closeBox(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) closeBox(); });
+    })();
+  </script>
+
+</body>
+</html>
