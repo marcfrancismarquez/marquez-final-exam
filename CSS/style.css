@@ -1,1 +1,128 @@
+/* Custom fonts (Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap');
 
+:root {
+  color-scheme: dark;
+}
+
+/* Smooth jump between sections, with room for the sticky header */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+/* Soft green glow behind the page so the dark theme is not flat */
+body {
+  background-image:
+    radial-gradient(60rem 30rem at 85% -5%, rgba(125, 166, 108, 0.10), transparent 60%),
+    radial-gradient(40rem 25rem at -10% 40%, rgba(42, 107, 77, 0.12), transparent 60%);
+  background-repeat: no-repeat;
+}
+
+/* Links and buttons always look and act clickable */
+a[href],
+button {
+  cursor: pointer;
+}
+
+/* ---------- Image slots ----------
+   A box that shows a placeholder until you add your image.
+   Put your photo in the <img> inside it and it covers the box. */
+.img-slot {
+  position: relative;
+  overflow: hidden;
+}
+
+.img-slot::before {
+  content: "Your photo here";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 0.85rem;
+  color: #7da66c;
+  background-image: repeating-linear-gradient(
+    135deg,
+    transparent 0 14px,
+    rgba(125, 166, 108, 0.08) 14px 15px
+  );
+  pointer-events: none;
+}
+
+/* Hide the broken-image icon while the file is missing */
+.img-slot img {
+  color: transparent;
+  font-size: 0;
+  z-index: 1;
+  transition: transform 0.5s ease;
+}
+
+/* Arch shape for the profile picture */
+.arch {
+  border-radius: 999px 999px 1.25rem 1.25rem;
+}
+
+/* ---------- Navigation ---------- */
+.nav-link {
+  position: relative;
+  padding-bottom: 2px;
+  transition: color 0.2s;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: #9bbf8a;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+  pointer-events: none;
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.nav-link.is-active {
+  color: #b7d3a8;
+}
+
+/* ---------- Skill chips ---------- */
+.chip {
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid #2f6f52;
+  background: #0b1210;
+  color: #b7d3a8;
+  transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.chip:hover {
+  background: #121c18;
+  border-color: #9bbf8a;
+  transform: translateY(-2px);
+}
+
+/* ---------- Cards (projects, skills, exhibit) ---------- */
+.card {
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #7da66c;
+  box-shadow: 0 18px 40px -18px rgba(125, 166, 108, 0.35);
+}
+
+.card:hover .img-slot img {
+  transform: scale(1.05);
+}
+
+/* ---------- Exhibit photos (open the photo viewer) ---------- */
+.
